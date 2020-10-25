@@ -1,5 +1,18 @@
 Welcome to the elevator_control wiki! This wiki is a documentation for my plan, thought process, and summarization of the Elevator Control Simulator.
 
-[Plan of Attack][1]
+# Table of Contents
 
-[1]: https://github.com/isaac-owens/Sosofly/wiki/Plan of Attack
+[Project Specs][1]
+
+[1]: https://github.com/isaac-owens/Sosofly/wiki/Project-Specs
+
+[Plan of Attack][2]
+
+[2]: https://github.com/isaac-owens/Sosofly/wiki/Plan-of-Attack
+
+[Summary][3]
+
+[3]: https://github.com/isaac-owens/Sosofly/wiki/Summary
+
+
+
