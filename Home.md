@@ -4,15 +4,15 @@ Welcome to the elevator_control wiki! This wiki is a documentation for my plan, 
 
 [Project Specs][1]
 
-[1]: https://github.com/isaac-owens/Sosofly/wiki/Project-Specs
+[1]: https://github.com/isaac-owens/elevator_control/wiki/Project-Specs
 
 [Plan of Attack][2]
 
-[2]: https://github.com/isaac-owens/Sosofly/wiki/Plan-of-Attack
+[2]: https://github.com/isaac-owens/elevator_control/wiki/Plan-of-Attack
 
 [Summary][3]
 
-[3]: https://github.com/isaac-owens/Sosofly/wiki/Summary
+[3]: https://github.com/isaac-owens/elevator_control/wiki/Summary
 
 
 
